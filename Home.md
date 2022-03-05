@@ -5,6 +5,6 @@ This is a college group project to recreate the Tetris (Atari) game from 1988.
 # Tetris (Atari) 1988
 
 # Nosus Studio
-[[Home/NosusStudio.png]]
+[[Wiki/Home/NosusStudio.png]]
 
 # Index
