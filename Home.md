@@ -20,16 +20,36 @@ This is a college group project to recreate the Tetris (Atari) game from 1988.
 
 # Index
 [**0. Home**](https://github.com/punto16/Project1-NosusStudio/wiki)
+
+***
+
 > [Tetris (Atari) 1988](https://github.com/punto16/Project1-NosusStudio/wiki#tetris-atari-1988)
+
 > [Nosus Studio](https://github.com/punto16/Project1-NosusStudio/wiki#nosus-studio)
+
 > [Index](https://github.com/punto16/Project1-NosusStudio/wiki#index)
 
 [**1. General Analysis**](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis)
 
+***
+
+
 [**2. Design**](https://github.com/punto16/Project1-NosusStudio/wiki/2.-Design)
+
+***
+
 
 [**3. UI**](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI)
 
+***
+
+
 [**4. Audio**](https://github.com/punto16/Project1-NosusStudio/wiki/4.-Audio)
 
+***
+
+
 [**5. Art**](https://github.com/punto16/Project1-NosusStudio/wiki/5.-Art)
+
+***
+
