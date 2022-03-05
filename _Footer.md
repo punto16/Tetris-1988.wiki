@@ -1,2 +1,2 @@
 **WARNING:**
-Nosus Studio is not the owner of any information or images in this Wiki. The Tetris company is the owner of the Tetris game license and the the majority of the content used in this wiki. The content can be used by anyone for non-comercial purpose.
+Nosus Studio is not the owner of any information or images in this Wiki. The Tetris Company is the owner of the Tetris game license and the the majority of the content used in this wiki. The content can be used by anyone for non-comercial purpose.
