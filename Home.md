@@ -20,6 +20,7 @@ Released on 1988 for arcades, developed by Atari Games, Tetris is the most iconi
 ### Francisco Ferrerós
 [Github account](https://github.com/kikofp02)
 ### Xavi Alcañiz
+[Github account](https://github.com/StarvinXarvin)
 
 # Index
 [**0. Home**](https://github.com/punto16/Project1-NosusStudio/wiki)
