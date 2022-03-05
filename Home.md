@@ -7,5 +7,11 @@ This is a college group project to recreate the Tetris (Atari) game from 1988.
 
 # Nosus Studio
 ![](https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/NosusStudio.png)
+## Team
+### Lluís González
+### Héctor Báscones 
+### Alex Delgado
+### Francisco Ferrerós
+### Xavi Alcañiz
 
 # Index
