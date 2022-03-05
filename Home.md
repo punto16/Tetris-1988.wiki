@@ -1,6 +1,6 @@
 Welcome to the Project1 - Nosus Studio wiki!
 
-This is a college group project to recreate the Tetris (Atari) game from 1988.
+This is a college group project to recreate the Tetris (Atari) arcade game from 1988.
 
 # Tetris (Atari) 1988
 Released on 1988 for arcades, developed by Atari Games, Tetris is the most iconic puzzle game. This game has been remastered and remaked many times over the years but the Atari Games version is a level by level structure game that consist of a rain of puzzle pieces that the player has to order on the flor trying to complete a full line in order to delete the line and win points.
