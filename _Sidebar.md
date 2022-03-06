@@ -25,6 +25,10 @@
 ***
 > [Genre](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#genre)
 
+>>  [Similar Games](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#similar-games)
+
+>>  [Market positioning and achievements](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#market-positioning-and-achievements)
+
 > [Technical Profile](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#technical-profile)
 
 > [History of the game](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#history-of-the-game)
@@ -44,6 +48,14 @@
 ***
 
 > [Menu workflow](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI#menu-workflow)
+
+>>  [Intro](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI#intro)
+
+>>  [Difficulties](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI#difficulties)
+
+>>  [Game stages](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI#game-stages)
+
+>>  [End game](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI#end-game)
 
 > [HUD analysis](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI#hud-analysis)
 
