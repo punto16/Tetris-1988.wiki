@@ -74,6 +74,12 @@ This is a college group project to recreate the Tetris (Atari) arcade game from 
 
 ***
 
+> [Mood analysis](https://github.com/punto16/Project1-NosusStudio/wiki/5.-Art#mood-analysis)
+
+> [Sprites](https://github.com/punto16/Project1-NosusStudio/wiki/5.-Art#sprites)
+
+> [Level Art](https://github.com/punto16/Project1-NosusStudio/wiki/5.-Art#level-art)
+
 ***
 
 [< Next page >](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis)
