@@ -47,7 +47,9 @@ Released on 1988 for arcades, developed by Atari Games, Tetris is the most iconi
 ***
 
 > [Level analysis](https://github.com/punto16/Project1-NosusStudio/wiki/2.-Design#level-analysis)
+
 > [Gameplay](https://github.com/punto16/Project1-NosusStudio/wiki/2.-Design#gameplay)
+
 > [Controls](https://github.com/punto16/Project1-NosusStudio/wiki/2.-Design#controls)
 
 [**3. UI**](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI)
@@ -55,7 +57,9 @@ Released on 1988 for arcades, developed by Atari Games, Tetris is the most iconi
 ***
 
 > [Menu workflow](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI#menu-workflow)
+
 > [HUD analysis](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI#hud-analysis)
+
 > [UI elements spritesheet](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI#ui-elements-spritesheet)
 
 [**4. Audio**](https://github.com/punto16/Project1-NosusStudio/wiki/4.-Audio)
