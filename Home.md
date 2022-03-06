@@ -66,6 +66,8 @@ This is a college group project to recreate the Tetris (Atari) arcade game from 
 
 ***
 
+> [Music](https://github.com/punto16/Project1-NosusStudio/wiki/4.-Audio#music)
+> [FX](https://github.com/punto16/Project1-NosusStudio/wiki/4.-Audio#FX)
 
 [**5. Art**](https://github.com/punto16/Project1-NosusStudio/wiki/5.-Art)
 
