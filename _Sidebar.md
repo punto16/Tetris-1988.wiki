@@ -1,4 +1,7 @@
 # Index
+
+***
+
 [**0. Home**](https://github.com/punto16/Project1-NosusStudio/wiki)
 
 ***
@@ -20,9 +23,12 @@
 
 > [Index](https://github.com/punto16/Project1-NosusStudio/wiki#index)
 
+***
+
 [**1. General Analysis**](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis)
 
 ***
+
 > [Genre](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#genre)
 
 >>  [Similar Games](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#similar-games)
@@ -32,6 +38,8 @@
 > [Technical Profile](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#technical-profile)
 
 > [History of the game](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#history-of-the-game)
+
+***
 
 [**2. Design**](https://github.com/punto16/Project1-NosusStudio/wiki/2.-Design)
 
@@ -61,6 +69,8 @@
 
 > [UI elements spritesheet](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI#ui-elements-spritesheet)
 
+***
+
 [**4. Audio**](https://github.com/punto16/Project1-NosusStudio/wiki/4.-Audio)
 
 ***
@@ -68,6 +78,8 @@
 > [Music](https://github.com/punto16/Project1-NosusStudio/wiki/4.-Audio#music)
 
 > [FX](https://github.com/punto16/Project1-NosusStudio/wiki/4.-Audio#FX)
+
+***
 
 [**5. Art**](https://github.com/punto16/Project1-NosusStudio/wiki/5.-Art)
 
