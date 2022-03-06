@@ -51,6 +51,8 @@
 
 > [Controls](https://github.com/punto16/Project1-NosusStudio/wiki/2.-Design#controls)
 
+***
+
 [**3. UI**](https://github.com/punto16/Project1-NosusStudio/wiki/3.-UI)
 
 ***
