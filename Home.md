@@ -36,7 +36,9 @@ Released on 1988 for arcades, developed by Atari Games, Tetris is the most iconi
 [**1. General Analysis**](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis)
 
 ***
-
+> [Genre](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#genre)
+> [Technical Profile](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#technical-profile)
+> [History of the game](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis#history-of-the-game)
 
 [**2. Design**](https://github.com/punto16/Project1-NosusStudio/wiki/2.-Design)
 
@@ -56,4 +58,8 @@ Released on 1988 for arcades, developed by Atari Games, Tetris is the most iconi
 [**5. Art**](https://github.com/punto16/Project1-NosusStudio/wiki/5.-Art)
 
 ***
+
+***
+
+[< Next page >](https://github.com/punto16/Project1-NosusStudio/wiki/1.-General-analysis)
 
