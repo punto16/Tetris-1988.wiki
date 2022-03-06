@@ -6,6 +6,17 @@
 > [Tetris (Atari) 1988](https://github.com/punto16/Project1-NosusStudio/wiki#tetris-atari-1988)
 
 > [Nosus Studio](https://github.com/punto16/Project1-NosusStudio/wiki#nosus-studio)
+>>  [Team](https://github.com/punto16/Project1-NosusStudio/wiki#team)
+>>>   [Lluís ](https://github.com/punto16/Project1-NosusStudio/wiki#llu%C3%ADs-gonz%C3%A1lez)
+
+>>>   [Héctor Báscones](https://github.com/punto16/Project1-NosusStudio/wiki#h%C3%A9ctor-b%C3%A1scones)
+
+>>>   [Alex Delgado](https://github.com/punto16/Project1-NosusStudio/wiki#alex-delgado)
+
+>>>   [Francisco Ferrerós](https://github.com/punto16/Project1-NosusStudio/wiki#francisco-ferrer%C3%B3s)
+
+>>>   [Xavi Alcañiz](https://github.com/punto16/Project1-NosusStudio/wiki#xavi-alca%C3%B1iz)
+
 
 > [Index](https://github.com/punto16/Project1-NosusStudio/wiki#index)
 
