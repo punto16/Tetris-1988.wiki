@@ -11,15 +11,26 @@ This is a college group project to recreate the Tetris (Atari) arcade game from 
 # Nosus Studio
 ![](https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/NosusStudio.png)
 ## Team
-### Lluís González
+[[https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/Team_photo.jpg | height = 300px]]
+### ROLE
+**Lluís González**
+
 [Github account](https://github.com/punto16)
-### Héctor Báscones
+### ROLE
+**Héctor Báscones**
+
 [Github account](https://github.com/Hekbas)
-### Alex Delgado
+### ROLE
+**Alex Delgado**
+
 [Github account](https://github.com/faelion)
-### Francisco Ferrerós
+### ROLE
+**Francisco Ferrerós**
+
 [Github account](https://github.com/kikofp02)
-### Xavi Alcañiz
+### ROLE
+**Xavi Alcañiz**
+
 [Github account](https://github.com/StarvinXarvin)
 
 # Index
