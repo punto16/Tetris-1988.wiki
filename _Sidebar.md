@@ -10,7 +10,7 @@
 
 > [Nosus Studio](https://github.com/punto16/Project1-NosusStudio/wiki#nosus-studio)
 >>  [Team](https://github.com/punto16/Project1-NosusStudio/wiki#team)
->>>   [Lluís ](https://github.com/punto16/Project1-NosusStudio/wiki#llu%C3%ADs-gonz%C3%A1lez)
+>>>   [QA](https://github.com/punto16/Project1-NosusStudio/wiki#qa)
 
 >>>   [Héctor Báscones](https://github.com/punto16/Project1-NosusStudio/wiki#h%C3%A9ctor-b%C3%A1scones)
 
