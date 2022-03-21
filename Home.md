@@ -23,7 +23,7 @@ This is a college group project to recreate the Tetris (Atari) arcade game from 
 
 [Github account](https://github.com/kikofp02)
 
-### Code
+### Coding
 **Héctor Báscones**
 
 [Github account](https://github.com/Hekbas)
