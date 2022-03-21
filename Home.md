@@ -5,30 +5,35 @@ This is a college group project to recreate the Tetris (Atari) arcade game from 
 # Tetris (Atari) 1988
 > Released on 1988 for arcades, developed by Atari Games, Tetris is the most iconic puzzle game. This game has been remastered and remaked many times over the years but the Atari Games version is a level by level structure game that consist of a rain of puzzle pieces that the player has to order on the flor trying to complete a full line in order to delete the line and win points.
 
-![](https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/Tetris.jpg)
+[[https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/Tetris.jpg | width = 300px]]
 
-![](https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/ArcadeTetris.jpg)
+[[https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/ArcadeTetris.jpg | width = 300px]]
 # Nosus Studio
-![](https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/NosusStudio.png)
+[[https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/NosusStudio.png | height = 300px]]
 ## Team
-[[https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/Team_photo.jpg | height = 300px]]
-### ROLE
-**Lluís González**
+[[https://github.com/punto16/Project1-NosusStudio/blob/main/Wiki/Home/Team_photo.jpg | height = 400px]]
 
-[Github account](https://github.com/punto16)
-### ROLE
-**Héctor Báscones**
-
-[Github account](https://github.com/Hekbas)
-### ROLE
+### QA
 **Alex Delgado**
 
 [Github account](https://github.com/faelion)
-### ROLE
+
+### Management
 **Francisco Ferrerós**
 
 [Github account](https://github.com/kikofp02)
-### ROLE
+
+### Code
+**Héctor Báscones**
+
+[Github account](https://github.com/Hekbas)
+
+### Design
+**Lluís González**
+
+[Github account](https://github.com/punto16)
+
+### Art
 **Xavi Alcañiz**
 
 [Github account](https://github.com/StarvinXarvin)
