@@ -12,13 +12,13 @@
 >>  [Team](https://github.com/punto16/Project1-NosusStudio/wiki#team)
 >>>   [QA](https://github.com/punto16/Project1-NosusStudio/wiki#qa)
 
->>>   [Héctor Báscones](https://github.com/punto16/Project1-NosusStudio/wiki#h%C3%A9ctor-b%C3%A1scones)
+>>>   [Management](https://github.com/punto16/Project1-NosusStudio/wiki#management)
 
->>>   [Alex Delgado](https://github.com/punto16/Project1-NosusStudio/wiki#alex-delgado)
+>>>   [Coding](https://github.com/punto16/Project1-NosusStudio/wiki#coding)
 
->>>   [Francisco Ferrerós](https://github.com/punto16/Project1-NosusStudio/wiki#francisco-ferrer%C3%B3s)
+>>>   [Design](https://github.com/punto16/Project1-NosusStudio/wiki#design)
 
->>>   [Xavi Alcañiz](https://github.com/punto16/Project1-NosusStudio/wiki#xavi-alca%C3%B1iz)
+>>>   [Art](https://github.com/punto16/Project1-NosusStudio/wiki#Art)
 
 
 > [Index](https://github.com/punto16/Project1-NosusStudio/wiki#index)
